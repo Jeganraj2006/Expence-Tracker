@@ -1,0 +1,6 @@
+/.local-postgres/
+/local-postgres.log
+/backend/target/
+/backend/*.log
+/frontend/node_modules/
+/.github/modernize/
